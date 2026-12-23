@@ -11,10 +11,15 @@ NRF
 #b8b08d
 #f2d492
 #f29559
+#FFFFFF
 ```
 
-Primary colors: (I may consider using orange)
+PRIMARY COLORS:
 ```palette
 #202c39
 #f2d492
+#f29559
 ```
+
+
+graphytos
